@@ -16,8 +16,11 @@
   <img src="https://img.shields.io/badge/Dart-^3.7.2-blue" alt="Dart ^3.7.2"/>
   <img src="https://img.shields.io/badge/Flutter-3.29.2-lightblue" alt="Flutter 3.29.2" style="margin-right: 25px;"/>
   <img src="https://img.shields.io/github/license/anthony9105/Canadian-Soccer-Club-public-documentation?color=%23FFD700" alt="License" style="margin-right: 25px;"/>
+  <a href="https://play.google.com/store/apps/details?id=com.canadianfootball.club" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Play-Download-orange?logo=googleplay&logoColor=white" alt="Get it on Google Play"/>
+  </a>
   <a href="https://apps.apple.com/us/app/canadian-soccer-club/id1564032686" target="_blank">
-    <img src="https://img.shields.io/badge/App%20Store-Download-%23FF0000?logo=apple&logoColor=white" alt="Download on App Store"/>
+    <img src="https://img.shields.io/badge/App%20Store-Download-%23F4B400?logo=apple&logoColor=white" alt="Download on App Store"/>
   </a>
   <a href="https://www.canadiansoccerclub.com" target="_blank">
     <img src="https://img.shields.io/badge/Website-Visit-%23E33D19?logo=google-chrome&logoColor=white" alt="Visit Website" style="margin-right: 25px;"/>
@@ -236,7 +239,7 @@ The backend is built with **Python 3.11** using the `Flask` framework, following
 - This frontend is built with Flutter and is fully cross-platform, running on:
   - ✅ [Web](https://www.canadiansoccerclub.com)
   - 📱 [iOS](https://apps.apple.com/us/app/canadian-soccer-club/id1564032686)
-  - 📱 Android (currently in Closed Testing)
+  - 📱 [Android](https://play.google.com/store/apps/details?id=com.canadianfootball.club)
 - The app is designed mobile-first but is compatable for web.
 - It connects to the Flask backend using HTTP services and securely manages authentication using cookies or tokens depending on platform.
 
